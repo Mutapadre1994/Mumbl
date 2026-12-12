@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>Télécharger la dernière version</b></a>
+  <a href="../../releases/latest"><img src="docs/download.svg" height="56" alt="Télécharger pour Android" /></a>
 </p>
 
 ---

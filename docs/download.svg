@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="64" viewBox="0 0 260 64">
+  <rect width="260" height="64" rx="12" fill="#111111"/>
+  <g fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M38 20v18"/>
+    <path d="M30 31l8 8 8-8"/>
+    <path d="M28 45h20"/>
+  </g>
+  <text x="66" y="28" fill="#bbbbbb" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" letter-spacing="0.5">TÉLÉCHARGER POUR</text>
+  <text x="66" y="48" fill="#ffffff" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600">Android</text>
+</svg>
