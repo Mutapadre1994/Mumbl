@@ -6,7 +6,7 @@
 
 <p align="center">
   Vos notes, paroles, accords et enregistrements vocaux réunis dans une seule note.<br/>
-  Application Android pour l'écriture musicale.
+  Une application Android pour l'écriture musicale, sans connexion internet et 100% secure.
 </p>
 
 <p align="center">
