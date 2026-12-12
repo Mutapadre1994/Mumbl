@@ -21,7 +21,7 @@ Mumbl est un carnet d'écriture pensé pour les auteurs et compositeurs. Les enr
 
 ## Fonctionnalités
 
-| | |
+| Fonction | Description |
 |---|---|
 | **Vocaux intégrés au texte** | Enregistrement en un geste, placé à la position du curseur. |
 | **Accords** | Grille d'accords affichée au-dessus des paroles. |
