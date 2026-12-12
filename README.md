@@ -19,6 +19,14 @@
 
 Mumbl est un carnet d'écriture pensé pour les auteurs et compositeurs. Les enregistrements vocaux s'insèrent directement dans le texte, à l'endroit exact où ils ont été pris : chaque mélodie reste associée au passage qu'elle accompagne.
 
+<p align="center">
+  <img src="docs/screens/1-accueil-grille.png" width="30%" alt="Accueil en grille" />
+  &nbsp;
+  <img src="docs/screens/2-note.png" width="30%" alt="Note avec accords et vocaux" />
+  &nbsp;
+  <img src="docs/screens/3-accueil-cartes.png" width="30%" alt="Accueil en liste" />
+</p>
+
 ## Fonctionnalités
 
 | Fonction | Description |
@@ -43,4 +51,4 @@ Installez la nouvelle version par-dessus la précédente. Les notes existantes n
 
 ## Configuration requise
 
-Android 8.0 ou version ultérieure.
+Android 8.0 ou version ultérieure. Application disponible en français, anglais, allemand et espagnol.
