@@ -5,7 +5,7 @@
 <h1 align="center">Mumbl</h1>
 
 <p align="center">
-  Vos ,otes,paroles,accords et enregistrements vocaux réunis dans une seule note.<br/>
+  Vos notes,paroles,accords et enregistrements vocaux réunis dans une seule note.<br/>
   Application Android pour l'écriture musicale.
 </p>
 
