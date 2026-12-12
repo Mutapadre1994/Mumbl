@@ -1,36 +1,46 @@
 <p align="center">
-  <img src="docs/icon.png" width="120" alt="Logo Mumbl" />
+  <img src="docs/icon.png" width="112" alt="Mumbl" />
 </p>
 
 <h1 align="center">Mumbl</h1>
 
 <p align="center">
-  <b>Tes paroles et tes vocaux, au même endroit.</b><br/>
-  Le carnet de création musicale pour Android.
+  Paroles, accords et enregistrements vocaux réunis dans une seule note.<br/>
+  Application Android pour l'écriture musicale.
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>⬇️ Télécharger Mumbl</b></a>
+  <a href="../../releases/latest"><b>Télécharger la dernière version</b></a>
 </p>
 
 ---
 
-Une mélodie te vient en tête ? Écris tes paroles et enregistre ta voix **directement dans le texte**, au bon endroit. Plus de vocaux perdus dans le dictaphone, plus de « c'était pour quel couplet déjà ? ».
+## Présentation
 
-- 🎙 **Des vocaux au milieu de tes paroles**, en un toucher.
-- 🎸 **Les accords au-dessus du texte**, pour retrouver ta grille.
-- 🎹 **Ton instru en boucle** pendant que tu écris et que tu enregistres.
-- 🛡 **Rien ne se perd** : sauvegarde automatique, historique des versions, corbeille.
-- 📄 **Partage tes textes** en PDF ou tes notes complètes avec leurs vocaux.
-- 🔒 **Sans pub, sans compte, sans internet.** Tes notes restent sur ton téléphone.
+Mumbl est un carnet d'écriture pensé pour les auteurs et compositeurs. Les enregistrements vocaux s'insèrent directement dans le texte, à l'endroit exact où ils ont été pris : chaque mélodie reste associée au passage qu'elle accompagne.
 
-## 📲 Installer
+## Fonctionnalités
 
-1. Touche **[Télécharger Mumbl](../../releases/latest)**, puis le fichier `.apk` sous « Assets ».
-2. Ouvre le fichier. Android demande d'**autoriser l'installation** : accepte.
-3. Si **Play Protect** affiche un avertissement, c'est normal pour une app hors Play Store : choisis **« Installer quand même »**.
-4. Au premier lancement, active **« Accès à tous les fichiers »** : c'est ce qui range tes notes dans `Documents/Mumbl`, où elles restent même si tu désinstalles l'app.
+| | |
+|---|---|
+| **Vocaux intégrés au texte** | Enregistrement en un geste, placé à la position du curseur. |
+| **Accords** | Grille d'accords affichée au-dessus des paroles. |
+| **Instrumental** | Lecture en boucle pendant l'écriture et l'enregistrement. |
+| **Sécurité des données** | Sauvegarde automatique, historique des versions et corbeille. |
+| **Export** | Paroles en PDF, notes complètes avec leurs enregistrements. |
+| **Confidentialité** | Aucune publicité, aucun compte, aucune connexion internet. |
 
-**Mettre à jour** : télécharge la nouvelle version et installe-la par-dessus. Tes notes ne bougent pas.
+## Installation
 
-Android 8 ou plus récent.
+1. Téléchargez le fichier `.apk` de la [dernière version](../../releases/latest).
+2. Ouvrez le fichier et autorisez l'installation depuis cette source.
+3. Si Play Protect affiche un avertissement, sélectionnez « Installer quand même ». Ce message apparaît pour toute application distribuée hors du Play Store.
+4. Au premier lancement, accordez l'accès aux fichiers. Les notes sont enregistrées dans `Documents/Mumbl` et sont conservées même si l'application est désinstallée.
+
+## Mises à jour
+
+Installez la nouvelle version par-dessus la précédente. Les notes existantes ne sont pas modifiées.
+
+## Configuration requise
+
+Android 8.0 ou version ultérieure.
