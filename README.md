@@ -5,7 +5,7 @@
 <h1 align="center">Mumbl</h1>
 
 <p align="center">
-  Vos notes, paroles, accords et enregistrements vocaux réunis dans une seule note.<br/>
+  Vos notes, paroles, accords et enregistrements vocaux réunis dans une seule note, avec un accordeur intégré.<br/>
   Une application Android pour l'écriture musicale, sans connexion internet et 100% secure.
 </p>
 
@@ -34,6 +34,8 @@ Mumbl est un carnet d'écriture pensé pour les auteurs et compositeurs. Les enr
 | **Vocaux intégrés au texte** | Enregistrement en un geste, placé à la position du curseur. |
 | **Accords** | Grille d'accords affichée au-dessus des paroles. |
 | **Instrumental** | Lecture en boucle pendant l'écriture et l'enregistrement. |
+| **Tempo et métronome** | BPM et tonalité de chaque note, métronome qui joue la tonique. |
+| **Accordeur** | Guitare 6 et 12 cordes, basse, banjo, bouzouki irlandais, mandoline, ukulélé. Corde reconnue automatiquement, son de référence, accordages alternatifs, notes en Do Ré Mi ou C D E. |
 | **Sécurité des données** | Sauvegarde automatique, historique des versions et corbeille. |
 | **Export** | Paroles en PDF, notes complètes avec leurs enregistrements. |
 | **Confidentialité** | Aucune publicité, aucun compte, aucune connexion internet. |
